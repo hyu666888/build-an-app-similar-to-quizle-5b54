@@ -79,7 +79,7 @@ export default function MatchMode({ cards, deckName, onBack }: Props) {
       <div className="min-h-screen bg-[#0f0e17] flex flex-col">
         <header className="border-b border-white/10 px-4 py-4">
           <div className="max-w-2xl mx-auto flex items-center gap-3">
-            <button onClick={onBack} className="text-gray-400 hover:text-white transition"><ArrowLeft className="w-5 h-5" /></button>
+            <button onClick={onBack} aria-label="Go back" className="text-gray-400 hover:text-white transition"><ArrowLeft className="w-5 h-5" /></button>
             <h1 className="text-white font-bold text-lg">{deckName} — Match</h1>
           </div>
         </header>
@@ -107,7 +107,7 @@ export default function MatchMode({ cards, deckName, onBack }: Props) {
     <div className="min-h-screen bg-[#0f0e17] flex flex-col">
       <header className="border-b border-white/10 px-4 py-4">
         <div className="max-w-2xl mx-auto flex items-center gap-3">
-          <button onClick={onBack} className="text-gray-400 hover:text-white transition"><ArrowLeft className="w-5 h-5" /></button>
+          <button onClick={onBack} aria-label="Go back" className="text-gray-400 hover:text-white transition"><ArrowLeft className="w-5 h-5" /></button>
           <h1 className="text-white font-bold text-lg">{deckName} — Match</h1>
           <div className="ml-auto flex items-center gap-1.5 text-emerald-400">
             <Timer className="w-4 h-4" />
@@ -128,7 +128,7 @@ export default function MatchMode({ cards, deckName, onBack }: Props) {
                 onClick={() => handleSelect(tile)}
                 disabled={tile.matched}
                 className={cn(
-                  'p-3 rounded-xl text-sm text-left leading-snug transition border min-h-[72px] flex items-center',
+                  'p-3 rounded-xl text-sm text-left leading-snug transition border h-[88px] flex items-center',
                   tile.matched && 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300 cursor-default opacity-60',
                   isSelected && !tile.matched && 'bg-indigo-600/20 border-indigo-500/40 text-white',
                   isWrong && 'bg-red-500/20 border-red-500/40 text-red-300',

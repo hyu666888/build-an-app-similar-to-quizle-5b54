@@ -122,7 +122,7 @@ export default function HomePage({ onSelectDeck, onOpenFriends, onOpenRooms }: H
         </div>
 
         {/* Tips */}
-        <div className="bg-indigo-600/10 border border-indigo-500/20 rounded-2xl p-4">
+        <div className="bg-indigo-600/20 border border-indigo-500/40 rounded-2xl p-4">
           <div className="flex items-start gap-3">
             <Trophy className="w-5 h-5 text-indigo-400 shrink-0 mt-0.5" />
             <div>

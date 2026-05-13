@@ -46,7 +46,7 @@ export default function QuizMode({ cards, deckName, onBack }: Props) {
       <div className="min-h-screen bg-[#0f0e17] flex flex-col">
         <header className="border-b border-white/10 px-4 py-4">
           <div className="max-w-2xl mx-auto flex items-center gap-3">
-            <button onClick={onBack} className="text-gray-400 hover:text-white transition"><ArrowLeft className="w-5 h-5" /></button>
+            <button onClick={onBack} aria-label="Go back" className="text-gray-400 hover:text-white transition"><ArrowLeft className="w-5 h-5" /></button>
             <h1 className="text-white font-bold text-lg">{deckName} — Quiz</h1>
           </div>
         </header>
@@ -100,7 +100,7 @@ export default function QuizMode({ cards, deckName, onBack }: Props) {
               <button
                 key={i}
                 onClick={() => handleSelect(choice)}
-                className={cn('w-full px-4 py-4 rounded-xl text-left text-sm leading-relaxed transition', style)}
+                className={cn('w-full px-4 py-4 rounded-xl text-left text-sm leading-relaxed transition focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none', style)}
               >
                 <span className="font-semibold mr-2 text-xs opacity-60">{String.fromCharCode(65 + i)}.</span>
                 {choice}
